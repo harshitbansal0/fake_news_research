@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+
+# Optional: faster tree boosting (on macOS may require: brew install libomp)
+# xgboost>=2.0
